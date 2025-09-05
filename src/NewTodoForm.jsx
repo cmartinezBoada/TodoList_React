@@ -1,7 +1,11 @@
 import {useState} from "react"
 export default function NewTodoForm({onCreateClicked}){
 	const [inputText, setInputText]=useState();
-	
+	console.log({
+	  inputText,
+	  hasOnCreateClicked: typeof onCreateClicked === "function"
+	});
+
 	return(
 		<div>
 			<input type="text"
