@@ -33,7 +33,4 @@ This project is deployed on [Vercel](https://vercel.com). After pushing changes 
 
 Live app: **[Your Vercel App URL](https://todo-list-react-five-kappa.vercel.app)**
 
-## 📸 Demo (Optional)
-Add a screenshot or GIF of the app in action:  
 
-![Todo App Screenshot](./screenshot.png)
